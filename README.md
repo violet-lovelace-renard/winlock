@@ -21,3 +21,5 @@ real-time win-rate estimation for deadlock
   * Neural network
   * Continuous RL methods
 * Output: confidence from 0 to 1 in the given team winning
+
+MOST IMPORTANT: SOULS & STRUCTURES WRT TIME
