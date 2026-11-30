@@ -1,7 +1,10 @@
+from boon import Demo, plot
+from pathlib import Path
+
 # 3. Create dataset (demo data -> important values)
 # -> Must determine how to extract data from demo
 
-def transform(demo):
+def transform(demoPath: Path):
     """
     Given a demo, extract the important data from it.
 
@@ -24,3 +27,7 @@ def transform(demo):
     * Individual bridge buffs: ModifierAppliedEvent
     * Individual souls: GoldHistoryEvent, CurrencyChangedEvent
     """
+
+    demo = Demo(str(demoPath))
+    print(demo.available_datasets())
+    print(demo.players)
