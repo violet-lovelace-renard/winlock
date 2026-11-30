@@ -83,10 +83,10 @@ def main() -> None:
     # -> Input: slice of match
     # -> Output: win %
 
-    match_id = 141297752
+    match_id = 143305202
 
     path = download_demo(match_id, verbose=True)
-    transform(path)
+    transform(path, snapshotRate=TICK)
 
     return
 
