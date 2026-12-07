@@ -23,3 +23,33 @@ real-time win-rate estimation for deadlock
 * Output: confidence from 0 to 1 in the given team winning
 
 MOST IMPORTANT: SOULS & STRUCTURES WRT TIME
+
+Logistic regression variables
+
+* Independent variables
+  1. Basic model (simple summary stats)
+     * Team gold (sum)
+     * Enemy gold (sum)
+     * Total structures alive (count)
+     * Enemy total structures alive (count)
+  2. Intermediate model (objectives)
+     * Team number of walkers alive (count)
+     * Enemy number of walkers alive (count)
+     * Team number of base guardians alive (count)
+     * Enemy number of base guardians alive (count)
+     * Team number of shrines alive (count)
+     * Enemy number of shrines alive (count)
+     * Patron health (number)
+     * Enemy patron health (number)
+  3. Advanced model (economy)
+     * Gold distribution (Gini coefficient)
+     * Enemy gold distribution (Gini coefficient)
+     * Teams gold ratio (team/enemy)
+     * Team kills (count)
+     * Enemy team kills (count)
+     * Mid boss kills (count)
+     * Enemy mid boss kills (count)
+     * Rift wins (count)
+     * Enemy rift wins (count)
+* Dependent variables
+  * Match win rate (log-odds)
