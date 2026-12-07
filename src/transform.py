@@ -18,8 +18,26 @@ type Snapshot = tuple[
         int, int,      # Midboss kills
         int, int,      # Rift wins
     ],
-    int
+    int                # Won in the end? (0 or 1)
 ]
+
+
+def prettyprint(snapshot: Snapshot) -> None:
+    print(f"Total souls\t{snapshot[0][0]}\t{snapshot[0][1]}")
+    print(f"Total structures\t{snapshot[0][2]}\t{snapshot[0][3]}")
+    print(f".... walkers\t{snapshot[0][4]}\t{snapshot[0][5]}")
+    print(f".... base guardians\t{snapshot[0][6]}\t{snapshot[0][7]}")
+    print(f".... shrines\t{snapshot[0][8]}\t{snapshot[0][9]}")
+    print(f".... patron %\t{snapshot[0][10]}\t{snapshot[0][11]}")
+    print(f"Gini coeffs\t{snapshot[0][12]}\t{snapshot[0][13]}")
+    print(f"Soul ratio\t{snapshot[0][14]}")
+    print(f"Player kills\t{snapshot[0][15]}\t{snapshot[0][16]}")
+    print(f"Midboss kills\t{snapshot[0][17]}\t{snapshot[0][18]}")
+    print(f"Rift wins\t{snapshot[0][19]}\t{snapshot[0][20]}")
+    print("------------------------")
+    print(f"Winner\t{snapshot[1]}")
+    print()
+
 
 def transform(demoPath: Path, snapshotRate: int) -> list[Snapshot]:
     demo = Demo(str(demoPath))
@@ -34,29 +52,7 @@ def transform(demoPath: Path, snapshotRate: int) -> list[Snapshot]:
     )
     print(nw)
     print(nw.columns)
-
-    # fig, ax = plot.summary(demo, columns=["net_worth"], portraits=False)
-    # fig.savefig("plot.png", dpi=160)
     
     teams = team_names()
 
-    destroyed = demo.objectives.filter(pl.col("health") == 0).sort("tick")
-    for row in destroyed.iter_rows(named=True):
-        time = demo.tick_to_clock_time(row["tick"])
-        team = teams.get(row["team_num"], "Unknown")
-        print(f"[{time}] {team} lost {row['objective_type']}")
-
-    troopers = (demo.troopers
-                .filter(pl.col("trooper_type") == "trooper_boss")\
-                # .filter(pl.col("health") == 0)
-                .sort("tick"))
-    x = 0
-    for row in troopers.iter_rows(named=True):
-        time = demo.tick_to_clock_time(row["tick"])
-        team = teams.get(row["team_num"], "Unknown")
-        # print(f"[{time}] {team} lost guardian")
-        print(f"{row["entity_id"]} {row["lane"]} {team}")
-        x += 1
-        if x > 20:
-            break
-    # Strategy: for each lane guardian, find the tick of the last row where it appears
+    return []
