@@ -10,11 +10,8 @@ API_BASE = "https://api.deadlock-api.com/v1"
 HEADERS = {}
 OUTPUT_DIR = Path("demos")
 
-# Determine tick rate (i.e., How granular is the model? Every 1 s or every
-# 30 s?) Note that doing this way means we should in theory randomize the phase
-# of event slicing. In essence, pick the starting offset between 0 and X s, and
-# look at the match status every X s from there.
-TICK = 60
+SNAPSHOT_RATE = 60  # How many seconds between snapshots we take
+TICK_RATE     = 64  # Valve server ticks (game updates) per second
 
 def get_demo_url(match_id: str | int, verbose: bool=False) -> str:
     url = f"{API_BASE}/matches/{match_id}/salts"
