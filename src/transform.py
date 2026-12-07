@@ -2,33 +2,26 @@ from boon import Demo, plot, team_names
 from pathlib import Path
 import polars as pl
 
-# 3. Create dataset (demo data -> important values)
-# -> Must determine how to extract data from demo
+type Snapshot = tuple[
+    tuple[
+        int, int,      # Gold
+        int, int,      # Structures (not including lane guardians)
 
-def transform(demoPath: Path, snapshotRate: int):
-    """
-    Given a demo, extract the important data from it.
+        int, int,      # Walkers
+        int, int,      # Barracks (base guardians)
+        int, int,      # Shrines
+        float, float,  # Patron health %
 
-    Data is static wrt match
-    ---
-    * Team composition: metadata -> player -> hero_id
+        float, float,  # Gini coefficients
+        float,         # Team gold ratio
+        int, int,      # Player kills
+        int, int,      # Midboss kills
+        int, int,      # Rift wins
+    ],
+    int
+]
 
-    Data is dynamic wrt match
-    ---
-    * Team souls: GoldHistoryEvent, CurrencyChangedEvent
-    * Team structure HPs: BossDamagedEvent, BossKilledEvent
-        * Lane guardians (3/team)
-        * Walkers (3/team)
-        * Base guardians (6/team)
-        * Shrines (2/team)
-        * Patron (untransformed, 1/team)
-        * Patron (transformed, 1/team)
-    * Team won last rift?: ObjectiveMaskEvent
-    * Individual rejuv credits: RejuvStatusEvent
-    * Individual bridge buffs: ModifierAppliedEvent
-    * Individual souls: GoldHistoryEvent, CurrencyChangedEvent
-    """
-
+def transform(demoPath: Path, snapshotRate: int) -> list[Snapshot]:
     demo = Demo(str(demoPath))
     sampled: pl.DataFrame = demo.snapshots(seconds=snapshotRate) # type: ignore
 
