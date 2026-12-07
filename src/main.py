@@ -1,6 +1,8 @@
-import shutil
+from datetime import datetime, timedelta, timezone
+from itertools import chain
 from pathlib import Path
 import requests
+import shutil
 from urllib.parse import urlparse
 import zstandard as zstd
 
@@ -12,6 +14,12 @@ OUTPUT_DIR = Path("demos")
 
 SNAPSHOT_RATE = 60  # How many seconds between snapshots we take
 TICK_RATE     = 64  # Valve server ticks (game updates) per second
+
+# Time range in the past to look for matches.
+SINCE_DAYS = 8
+TO_DAYS    = 1
+
+MAX_MATCHES = 1
 
 def get_demo_url(match_id: str | int, verbose: bool=False) -> str:
     url = f"{API_BASE}/matches/{match_id}/salts"
@@ -66,26 +74,33 @@ def download_demo(match_id: str | int, verbose: bool=False) -> Path:
             temp_path.unlink()
 
 def main() -> None:
-    # 1. Get match IDs for data analysis (none -> match id)
-    # -> Must filter on high skill rating, last patch
+    since = datetime.now(timezone.utc) - timedelta(days=SINCE_DAYS)
+    to = datetime.now(timezone.utc) - timedelta(days=TO_DAYS)
 
-    # 2. Bulk get demo data (id -> demo data)
-    # -> Must determine schema/query
+    params = {
+        "match_mode": "ranked",
+        "min_average_badge": 110,  # Average rank >= Eternus
+        "min_unix_timestamp": int(since.timestamp()),
+        "max_unix_timestamp": int(to.timestamp()),
+        "order_by": "start_time",
+        "order_direction": "desc",
+        "limit": MAX_MATCHES,
+    }
 
-    # 3. Create dataset (demo data -> important values)
-    # -> Must determine how to extract data from demo
+    response = requests.get(
+        f"{API_BASE}/matches/metadata",
+        params=params,
+        timeout=30,
+    )
+    response.raise_for_status()
+    matches = response.json()
+    ids = [match["match_id"] for match in matches]
 
-    # 4. Create analysis pipeline (values -> results)
-    # -> Must determine statistical models
-    # -> Input: slice of match
-    # -> Output: win %
+    paths = [download_demo(match_id, verbose=True) for match_id in ids
+                    if get_demo_url(match_id, verbose=True)]
+    snapshotsGrouped = [transform(path, snapshotRate=SNAPSHOT_RATE) for path in paths]
+    snapshots = list(chain.from_iterable(snapshotsGrouped))
 
-    match_id = 143305202
-
-    path = download_demo(match_id, verbose=True)
-    transform(path, snapshotRate=TICK)
-
-    return
 
 if __name__ == "__main__":
     main()
