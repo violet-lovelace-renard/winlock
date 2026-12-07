@@ -74,8 +74,8 @@ def download_demo(match_id: str | int, verbose: bool=False) -> Path:
             temp_path.unlink()
 
 def main() -> None:
-    since = datetime.now(timezone.utc) - timedelta(days=SINCE_DAYS)
-    to = datetime.now(timezone.utc) - timedelta(days=TO_DAYS)
+    since = datetime(2026, 12, 7) - timedelta(days=SINCE_DAYS)
+    to = datetime(2026, 12, 7) - timedelta(days=TO_DAYS)
 
     params = {
         "match_mode": "ranked",
