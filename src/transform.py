@@ -51,19 +51,19 @@ def _mirror_features(features: SnapshotFeatures) -> SnapshotFeatures:
 
 
 def prettyprint(snapshot: Snapshot) -> None:
-    print(f"Total souls\t{snapshot[0][0]}\t{snapshot[0][1]}")
+    print(f"Total souls\t\t{snapshot[0][0]}\t{snapshot[0][1]}")
     print(f"Total structures\t{snapshot[0][2]}\t{snapshot[0][3]}")
-    print(f".... walkers\t{snapshot[0][4]}\t{snapshot[0][5]}")
+    print(f".... walkers\t\t{snapshot[0][4]}\t{snapshot[0][5]}")
     print(f".... base guardians\t{snapshot[0][6]}\t{snapshot[0][7]}")
-    print(f".... shrines\t{snapshot[0][8]}\t{snapshot[0][9]}")
-    print(f".... patron %\t{snapshot[0][10]}\t{snapshot[0][11]}")
-    print(f"Gini coeffs\t{snapshot[0][12]}\t{snapshot[0][13]}")
-    print(f"Soul ratio\t{snapshot[0][14]}")
-    print(f"Player kills\t{snapshot[0][15]}\t{snapshot[0][16]}")
-    print(f"Midboss kills\t{snapshot[0][17]}\t{snapshot[0][18]}")
-    print(f"Rift wins\t{snapshot[0][19]}\t{snapshot[0][20]}")
-    print("------------------------")
-    print(f"Winner\t{snapshot[1]}")
+    print(f".... shrines\t\t{snapshot[0][8]}\t{snapshot[0][9]}")
+    print(f".... patron %\t\t{snapshot[0][10]*100}\t{snapshot[0][11]*100}")
+    print(f"Gini coeffs\t\t{snapshot[0][12]}\t{snapshot[0][13]}")
+    print(f"Soul ratio\t\t{snapshot[0][14]}")
+    print(f"Player kills\t\t{snapshot[0][15]}\t{snapshot[0][16]}")
+    print(f"Midboss kills\t\t{snapshot[0][17]}\t{snapshot[0][18]}")
+    print(f"Rift wins\t\t{snapshot[0][19]}\t{snapshot[0][20]}")
+    print("------------------------------------")
+    print(f"Winner\t\t\t{snapshot[1]}")
     print()
 
 
