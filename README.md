@@ -24,6 +24,16 @@ real-time win-rate estimation for deadlock
 
 MOST IMPORTANT: SOULS & STRUCTURES WRT TIME
 
+## Replay snapshots
+
+`transform(demo_path, snapshot_rate)` returns the extracted `Snapshot` rows.
+Only completed 6v6 demos are used; other roster sizes are logged and skipped.
+Each sampled tick produces two rows, ordered by `team_num` and then mirrored
+for the other team's perspective, with the winner label reversed for the
+mirrored row. The team "souls" value uses player `gold_net_worth`; player and
+objective states carry forward between recorded ticks, while mid-boss and Rift
+counts include events up to that tick.
+
 Logistic regression variables
 
 * Independent variables
