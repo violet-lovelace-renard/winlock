@@ -67,6 +67,19 @@ def prettyprint(snapshot: Snapshot) -> None:
     print()
 
 
+def write_csv(snapshots: list[Snapshot], filepath: Path) -> None:
+    with open(filepath, "w") as f:
+        f.write("aiswinner,soulsa,soulsb,structuresa,structuresb,"
+                "walkersa,walkersb,barracksa,barracksb,shrinesa,shrinesb,"
+                "patrona,patronb,ginia,ginib,soulratio,killsa,killsb,"
+                "midbossesa,midbossesb,riftsa,riftsb\n")
+
+        for s in snapshots:
+            f.write(f"{s[1]},")
+            f.write(",".join([str(i) for i in s[0]]))
+            f.write("\n")
+
+
 def transform(demoPath: Path, snapshotRate: int) -> list[Snapshot]:
     if snapshotRate <= 0:
         raise ValueError("snapshotRate must be a positive number of seconds.")

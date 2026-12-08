@@ -1,3 +1,4 @@
 demos/
 .venv/
 **/__pycache__/
+*.csv

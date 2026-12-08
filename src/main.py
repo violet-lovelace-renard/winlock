@@ -1,8 +1,9 @@
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
 from itertools import chain
 from pathlib import Path
 import requests
 import shutil
+from sys import argv
 from urllib.parse import urlparse
 import zstandard as zstd
 
@@ -100,6 +101,10 @@ def main() -> None:
                     if get_demo_url(match_id, verbose=True)]
     snapshotsGrouped = [transform(path, snapshotRate=SNAPSHOT_RATE) for path in paths]
     snapshots = list(chain.from_iterable(snapshotsGrouped))
+    if len(argv) >= 2:
+        write_csv(snapshots, Path(argv[1]))
+    else:
+        write_csv(snapshots, Path(f"{datetime.now().isoformat().replace(":", "_")}.csv"))
 
 
 if __name__ == "__main__":
