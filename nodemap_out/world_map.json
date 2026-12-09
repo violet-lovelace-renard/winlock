@@ -1,0 +1,581 @@
+{
+ "nodes": {
+  "HK_END": {
+   "pos": [
+    -1280.0,
+    -7701.3
+   ],
+   "team": 1,
+   "structure": "end"
+  },
+  "HK_BG_L": {
+   "pos": [
+    480.0,
+    -6576.0
+   ],
+   "team": 1,
+   "structure": "base_guardian",
+   "lane": "L",
+   "tier": 3
+  },
+  "HK_BG_M": {
+   "pos": [
+    -1280.0,
+    -5456.4
+   ],
+   "team": 1,
+   "structure": "base_guardian",
+   "lane": "M",
+   "tier": 3
+  },
+  "HK_BG_R": {
+   "pos": [
+    -3040.0,
+    -6576.0
+   ],
+   "team": 1,
+   "structure": "base_guardian",
+   "lane": "R",
+   "tier": 3
+  },
+  "HK_W_L": {
+   "pos": [
+    5628.0,
+    -5060.0
+   ],
+   "team": 1,
+   "structure": "walker",
+   "lane": "L",
+   "tier": 2
+  },
+  "J_HK_L": {
+   "pos": [
+    2163.9,
+    -3659.4
+   ],
+   "team": null,
+   "structure": null
+  },
+  "HK_W_M": {
+   "pos": [
+    -1288.0,
+    -3472.0
+   ],
+   "team": 1,
+   "structure": "walker",
+   "lane": "M",
+   "tier": 2
+  },
+  "J_HK_R": {
+   "pos": [
+    -3844.9,
+    -4010.7
+   ],
+   "team": null,
+   "structure": null
+  },
+  "HK_W_R": {
+   "pos": [
+    -6272.0,
+    -4736.0
+   ],
+   "team": 1,
+   "structure": "walker",
+   "lane": "R",
+   "tier": 2
+  },
+  "HK_LG_L": {
+   "pos": [
+    7040.0,
+    -1984.0
+   ],
+   "team": 1,
+   "structure": "lane_guardian",
+   "lane": "L",
+   "tier": 1
+  },
+  "SHOP_N": {
+   "pos": [
+    3890.6,
+    -1194.7
+   ],
+   "team": null,
+   "structure": null
+  },
+  "HK_LG_M": {
+   "pos": [
+    0.0,
+    -1792.0
+   ],
+   "team": 1,
+   "structure": "lane_guardian",
+   "lane": "M",
+   "tier": 1
+  },
+  "J_N_R": {
+   "pos": [
+    -3981.4,
+    -2007.9
+   ],
+   "team": null,
+   "structure": null
+  },
+  "HK_LG_R": {
+   "pos": [
+    -8192.0,
+    -1856.0
+   ],
+   "team": 1,
+   "structure": "lane_guardian",
+   "lane": "R",
+   "tier": 1
+  },
+  "MID_1": {
+   "pos": [
+    7648.0,
+    0.0
+   ],
+   "team": null,
+   "structure": null
+  },
+  "MID_2": {
+   "pos": [
+    3209.0,
+    525.5
+   ],
+   "team": null,
+   "structure": null
+  },
+  "MID_3": {
+   "pos": [
+    0.0,
+    0.0
+   ],
+   "team": null,
+   "structure": null
+  },
+  "MID_4": {
+   "pos": [
+    -3177.0,
+    -521.6
+   ],
+   "team": null,
+   "structure": null
+  },
+  "MID_5": {
+   "pos": [
+    -6350.0,
+    -364.7
+   ],
+   "team": null,
+   "structure": null
+  },
+  "AM_LG_L": {
+   "pos": [
+    8128.0,
+    1856.0
+   ],
+   "team": 0,
+   "structure": "lane_guardian",
+   "lane": "L",
+   "tier": 1
+  },
+  "J_S_L": {
+   "pos": [
+    4013.4,
+    2011.8
+   ],
+   "team": null,
+   "structure": null
+  },
+  "AM_LG_M": {
+   "pos": [
+    0.0,
+    1792.0
+   ],
+   "team": 0,
+   "structure": "lane_guardian",
+   "lane": "M",
+   "tier": 1
+  },
+  "SHOP_S": {
+   "pos": [
+    -3867.5,
+    1192.7
+   ],
+   "team": null,
+   "structure": null
+  },
+  "AM_LG_R": {
+   "pos": [
+    -7040.0,
+    1984.0
+   ],
+   "team": 0,
+   "structure": "lane_guardian",
+   "lane": "R",
+   "tier": 1
+  },
+  "AM_W_L": {
+   "pos": [
+    6443.9,
+    4776.4
+   ],
+   "team": 0,
+   "structure": "walker",
+   "lane": "L",
+   "tier": 2
+  },
+  "J_AM_L": {
+   "pos": [
+    3876.9,
+    4014.6
+   ],
+   "team": null,
+   "structure": null
+  },
+  "AM_W_M": {
+   "pos": [
+    1288.0,
+    3472.0
+   ],
+   "team": 0,
+   "structure": "walker",
+   "lane": "M",
+   "tier": 2
+  },
+  "J_AM_R": {
+   "pos": [
+    -2131.9,
+    3663.3
+   ],
+   "team": null,
+   "structure": null
+  },
+  "AM_W_R": {
+   "pos": [
+    -5416.0,
+    5024.0
+   ],
+   "team": 0,
+   "structure": "walker",
+   "lane": "R",
+   "tier": 2
+  },
+  "AM_BG_L": {
+   "pos": [
+    3040.0,
+    6592.0
+   ],
+   "team": 0,
+   "structure": "base_guardian",
+   "lane": "L",
+   "tier": 3
+  },
+  "AM_BG_M": {
+   "pos": [
+    1280.0,
+    5454.0
+   ],
+   "team": 0,
+   "structure": "base_guardian",
+   "lane": "M",
+   "tier": 3
+  },
+  "AM_BG_R": {
+   "pos": [
+    -480.0,
+    6592.0
+   ],
+   "team": 0,
+   "structure": "base_guardian",
+   "lane": "R",
+   "tier": 3
+  },
+  "AM_END": {
+   "pos": [
+    1280.0,
+    7706.7
+   ],
+   "team": 0,
+   "structure": "end"
+  }
+ },
+ "edges": [
+  [
+   "HK_END",
+   "HK_BG_L"
+  ],
+  [
+   "HK_END",
+   "HK_BG_M"
+  ],
+  [
+   "HK_END",
+   "HK_BG_R"
+  ],
+  [
+   "HK_BG_L",
+   "HK_BG_M"
+  ],
+  [
+   "HK_BG_M",
+   "HK_BG_R"
+  ],
+  [
+   "HK_BG_L",
+   "HK_W_L"
+  ],
+  [
+   "HK_BG_M",
+   "J_HK_L"
+  ],
+  [
+   "HK_BG_M",
+   "HK_W_M"
+  ],
+  [
+   "HK_BG_M",
+   "J_HK_R"
+  ],
+  [
+   "HK_BG_R",
+   "HK_W_R"
+  ],
+  [
+   "HK_W_L",
+   "J_HK_L"
+  ],
+  [
+   "J_HK_L",
+   "HK_W_M"
+  ],
+  [
+   "HK_W_M",
+   "J_HK_R"
+  ],
+  [
+   "J_HK_R",
+   "HK_W_R"
+  ],
+  [
+   "HK_W_L",
+   "HK_LG_L"
+  ],
+  [
+   "J_HK_L",
+   "SHOP_N"
+  ],
+  [
+   "HK_W_M",
+   "HK_LG_M"
+  ],
+  [
+   "J_HK_R",
+   "J_N_R"
+  ],
+  [
+   "HK_W_R",
+   "HK_LG_R"
+  ],
+  [
+   "HK_LG_L",
+   "SHOP_N"
+  ],
+  [
+   "SHOP_N",
+   "HK_LG_M"
+  ],
+  [
+   "HK_LG_M",
+   "J_N_R"
+  ],
+  [
+   "J_N_R",
+   "HK_LG_R"
+  ],
+  [
+   "HK_LG_L",
+   "MID_1"
+  ],
+  [
+   "SHOP_N",
+   "MID_2"
+  ],
+  [
+   "HK_LG_M",
+   "MID_3"
+  ],
+  [
+   "J_N_R",
+   "MID_4"
+  ],
+  [
+   "HK_LG_R",
+   "MID_5"
+  ],
+  [
+   "MID_1",
+   "MID_2"
+  ],
+  [
+   "MID_2",
+   "MID_3"
+  ],
+  [
+   "MID_3",
+   "MID_4"
+  ],
+  [
+   "MID_4",
+   "MID_5"
+  ],
+  [
+   "MID_1",
+   "AM_LG_L"
+  ],
+  [
+   "MID_2",
+   "J_S_L"
+  ],
+  [
+   "MID_3",
+   "AM_LG_M"
+  ],
+  [
+   "MID_4",
+   "SHOP_S"
+  ],
+  [
+   "MID_5",
+   "AM_LG_R"
+  ],
+  [
+   "AM_LG_L",
+   "J_S_L"
+  ],
+  [
+   "J_S_L",
+   "AM_LG_M"
+  ],
+  [
+   "AM_LG_M",
+   "SHOP_S"
+  ],
+  [
+   "SHOP_S",
+   "AM_LG_R"
+  ],
+  [
+   "AM_LG_L",
+   "AM_W_L"
+  ],
+  [
+   "J_S_L",
+   "J_AM_L"
+  ],
+  [
+   "AM_LG_M",
+   "AM_W_M"
+  ],
+  [
+   "SHOP_S",
+   "J_AM_R"
+  ],
+  [
+   "AM_LG_R",
+   "AM_W_R"
+  ],
+  [
+   "AM_W_L",
+   "J_AM_L"
+  ],
+  [
+   "J_AM_L",
+   "AM_W_M"
+  ],
+  [
+   "AM_W_M",
+   "J_AM_R"
+  ],
+  [
+   "J_AM_R",
+   "AM_W_R"
+  ],
+  [
+   "AM_W_L",
+   "AM_BG_L"
+  ],
+  [
+   "J_AM_L",
+   "AM_BG_M"
+  ],
+  [
+   "AM_W_M",
+   "AM_BG_M"
+  ],
+  [
+   "J_AM_R",
+   "AM_BG_M"
+  ],
+  [
+   "AM_W_R",
+   "AM_BG_R"
+  ],
+  [
+   "AM_BG_L",
+   "AM_BG_M"
+  ],
+  [
+   "AM_BG_M",
+   "AM_BG_R"
+  ],
+  [
+   "AM_BG_L",
+   "AM_END"
+  ],
+  [
+   "AM_BG_M",
+   "AM_END"
+  ],
+  [
+   "AM_BG_R",
+   "AM_END"
+  ]
+ ],
+ "lanes": {
+  "L": [
+   "AM_END",
+   "AM_BG_L",
+   "AM_W_L",
+   "AM_LG_L",
+   "MID_1",
+   "HK_LG_L",
+   "HK_W_L",
+   "HK_BG_L",
+   "HK_END"
+  ],
+  "M": [
+   "AM_END",
+   "AM_BG_M",
+   "AM_W_M",
+   "AM_LG_M",
+   "MID_3",
+   "HK_LG_M",
+   "HK_W_M",
+   "HK_BG_M",
+   "HK_END"
+  ],
+  "R": [
+   "AM_END",
+   "AM_BG_R",
+   "AM_W_R",
+   "AM_LG_R",
+   "MID_5",
+   "HK_LG_R",
+   "HK_W_R",
+   "HK_BG_R",
+   "HK_END"
+  ]
+ }
+}

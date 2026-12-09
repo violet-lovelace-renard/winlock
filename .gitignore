@@ -1,4 +1,5 @@
 demos/
 .venv/
 **/__pycache__/
-*.csv
+**/target/
+Cargo.lock

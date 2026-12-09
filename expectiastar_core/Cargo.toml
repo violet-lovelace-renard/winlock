@@ -1,0 +1,16 @@
+[package]
+name = "expectiastar_core"
+version = "0.1.0"
+edition = "2021"
+description = "Rust core of ExpectiAStar: game rules, alpha-beta and best-first search, synthetic games"
+
+[lib]
+name = "expectiastar_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
